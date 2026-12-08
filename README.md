@@ -1,31 +1,32 @@
-# Hi! I'm Daniel Tirado, 
-## a Software Developer experienced in Python and C#.
+# Hi, I'm Daniel Tirado
 
-One of my most significant projects (2023) was contributing to a virtual reality research initiative at the Université de Montréal focused on vision recovery. I participated in the development of a VR environment built with Unity and Blender, where I implemented real-time functionality and interface logic in C#. The system integrated a treadmill device to synchronize real-world movement with a virtual environment.
+IT Service Desk SME and biomedical engineer who builds backend tools with Python, FastAPI, and PostgreSQL. I work in English with U.S. operations and international technical teams, and I build tools to solve the problems I see in IT support.
 
-More recently, I have been developing desktop applications using PyQt and SQLite, building structured, business-oriented solutions such as a restaurant order management system.
+## Featured projects
 
-I am currently expanding my expertise in backend development and software architecture, aiming to design scalable and maintainable systems.
+**[Ticket Creator](https://github.com/josedanieltiradoramirez/ticket-creator-app)** | [Live demo](https://ticket-creator-app-7ou6.onrender.com)
+Ticket and knowledge management system for IT support teams that captures troubleshooting knowledge while incidents are solved. Reusable troubleshooting templates, a linked knowledge base, and automated ticket documentation.
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `JWT`
 
----
+**[Quick Notes](https://github.com/josedanieltiradoramirez/quick-notes-app)** | [Live demo](https://quick-notes-app-blfx.onrender.com/)
+Note-taking web app with notebooks, folders, bibliographies, and tag-based search, with JWT authentication and per-user ownership.
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `JavaScript`
 
-## What I'm doing now
+## Tech
 
-- I’m currently working on a Restaurant Order Management System built with PyQt and SQLite, focusing on clean architecture and scalability.
+Python, SQL, FastAPI, REST APIs, PostgreSQL, SQLAlchemy, Alembic, Pydantic, JWT, JavaScript, Git
 
-- I’m currently learning backend development with Python and deepening my understanding of software architecture and system design.
+## Background
 
-- I’m looking to collaborate on Python projects, backend systems, or practical business applications.
+- Biomedical Engineering, University of Guadalajara.
+- 2023: research intern at the Université de Montréal, building a Unity (C#) virtual environment that synchronized treadmill movement with a digital environment for vision recovery research.
 
-- I’m looking for guidance on advanced backend concepts, API design, and transitioning desktop applications to web-based systems.
+## What I'm looking for
 
-- Ask me about Python, PyQt, SQLite, Unity, C#, or integrating hardware with software systems.
+A Technical Support or Application Support Engineering role where I can combine troubleshooting with API and database work. Open to remote.
 
-- How to reach me:
-  - LinkedIn: www.linkedin.com/in/josedanieltiradoramirez  
-  - Email: josedanieltiradoramirez@gmail.com
+## Contact
 
-
-- Fun fact: I’ve worked on a virtual reality research project that mapped real-world movement into a synchronized digital environment.
-
+- LinkedIn: [linkedin.com/in/josedanieltiradoramirez](https://www.linkedin.com/in/josedanieltiradoramirez)
+- Email: josedanieltiradoramirez@gmail.com
 
